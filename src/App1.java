@@ -140,7 +140,7 @@ public class App1 {
                 g2.setColor(CARD_HIDDEN_FG);
                 g2.setFont(new Font("SansSerif", Font.BOLD, 32));
                 fm = g2.getFontMetrics();
-                String txt = String.valueOf(bloco.id);
+                String txt = "Clique!";
                 g2.drawString(txt, (w - fm.stringWidth(txt)) / 2, h / 2 + fm.getAscent() / 2 - 4);
 
             } else {
